@@ -39,6 +39,7 @@
   .paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
   .path{border:1px solid var(--line);border-radius:6px;padding:20px}
   .path h3{color:var(--blue);font-size:18px;margin-bottom:10px}
+  .path p{margin:0;font-size:15.5px}
   .path ol{margin:0;padding-left:20px;font-size:15.5px}
   .path li{margin-bottom:8px}
   .note{font-size:14.5px;color:var(--muted)}
@@ -46,17 +47,10 @@
   summary{font-weight:600;cursor:pointer;color:var(--blue)}
   details p{margin:10px 0 0;font-size:15.5px}
   .contact-box{background:var(--soft);border-radius:6px;padding:18px 20px}
-  .uni-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--line);margin:6px 0 18px}
-  .uni-tabs button{font:inherit;font-size:15px;font-weight:600;background:none;border:none;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 14px;color:var(--muted);cursor:pointer}
-  .uni-tabs button[aria-selected="true"]{color:var(--blue);border-bottom-color:var(--orange)}
-  .uni-tabs button:hover{color:var(--blue)}
-  .pending{font-size:15px;color:var(--muted);font-style:italic;margin:0}
-  .panel-foot{margin-top:16px;font-size:15px}
-  .tbc{color:var(--muted);font-style:italic}
   .archive-list{columns:2 300px;padding-left:20px;font-size:15.5px;margin:0 0 20px}
   .archive-list li{margin-bottom:6px;break-inside:avoid}
   #archive h3{font-size:18px;color:var(--blue);margin:18px 0 8px}
-  h1,h2,h3,.dept,.main-nav a,.uni-tabs button,.cta{font-family:Montserrat,"Source Sans 3",Arial,sans-serif}
+  h1,h2,h3,.dept,.main-nav a,.cta{font-family:Montserrat,"Source Sans 3",Arial,sans-serif}
   .demo-bar{background:#FFF4E5;color:#7a3a00;font-size:14px;text-align:center;padding:6px 12px;border-bottom:1px solid #f3d3a8}
   .site-head{background:#fff;border-top:6px solid var(--orange)}
   .head-inner{padding:22px 24px 18px}
@@ -158,7 +152,7 @@
         <div><b>Credit hours</b>2</div>
         <div><b>Syllabus</b>Coming soon</div>
       </div>
-      <div class="enroll"><strong>To enroll:</strong> Illinois students register for PS 590. Students at other member universities: see <a href="#how-to-enroll">How to Enroll</a> for your university.</div>
+      <div class="enroll"><strong>To enroll:</strong> Illinois students register for PS 590. Students at other participating universities: see <a href="#how-to-enroll">How to Enroll</a>.</div>
     </article>
 
     <article class="course" id="deep-neural-networks">
@@ -176,76 +170,23 @@
         <div><b>Credit hours</b>2</div>
         <div><b>Prerequisites</b>Comfortable working in R; a first-year graduate sequence in quantitative social science methods (or equivalent)</div>
       </div>
-      <div class="enroll"><strong>To enroll:</strong> Illinois students register for PS 590, section B. Students at other member universities: see <a href="#how-to-enroll">How to Enroll</a> for your university.</div>
-    </article>
-
-    <article class="course osu" id="quant-2-mle">
-      <div class="top">
-        <div><span class="inst">Hosted by Ohio State</span><h3>Quant 2 (MLE)</h3></div>
-      </div>
-      <p>Maximum likelihood estimation. Details will be posted here soon.</p>
-      <div class="facts">
-        <div><b>Instructor</b>Maria Silfa</div>
-        <div><b>Time and dates</b>To be announced</div>
-      </div>
-      <div class="enroll"><strong>Interested?</strong> Contact the instructor or your university's PoliSci U contact (see <a href="#how-to-enroll">How to Enroll</a>).</div>
-    </article>
-
-    <article class="course osu" id="formal-theory-1">
-      <div class="top">
-        <div><span class="inst">Hosted by Ohio State</span><h3>Formal Theory 1</h3></div>
-      </div>
-      <p>Details will be posted here soon.</p>
-      <div class="facts">
-        <div><b>Instructor</b>Zuheir Desai</div>
-        <div><b>Time and dates</b>To be announced</div>
-      </div>
-      <div class="enroll"><strong>Interested?</strong> Contact the instructor or your university's PoliSci U contact (see <a href="#how-to-enroll">How to Enroll</a>).</div>
+      <div class="enroll"><strong>To enroll:</strong> Illinois students register for PS 590, section B. Students at other participating universities: see <a href="#how-to-enroll">How to Enroll</a>.</div>
     </article>
 
   </section>
 
   <section id="how-to-enroll">
     <h2>How to Enroll</h2>
-    <p>Steps depend on your home university and where the course is taught. Choose your university.</p>
-    <div class="uni-tabs" role="tablist" aria-label="Choose your university">
-      <button type="button" role="tab" id="tab-illinois" aria-controls="enroll-illinois" aria-selected="true">Illinois</button>
-      <button type="button" role="tab" id="tab-minnesota" aria-controls="enroll-minnesota" aria-selected="false">Minnesota</button>
-      <button type="button" role="tab" id="tab-ohio-state" aria-controls="enroll-ohio-state" aria-selected="false">Ohio State</button>
-      <button type="button" role="tab" id="tab-wisconsin" aria-controls="enroll-wisconsin" aria-selected="false">Wisconsin–Madison</button>
+    <div class="paths">
+      <div class="path">
+        <h3>University of Illinois Urbana-Champaign students</h3>
+        <p>Register for the course through the usual Illinois registration system using the course number listed above.</p>
+      </div>
+      <div class="path">
+        <h3>Students at other participating universities</h3>
+        <p>Contact your department's graduate office for information about registering through your home university.</p>
+      </div>
     </div>
-      <div class="uni-panel" id="enroll-illinois" role="tabpanel" aria-labelledby="tab-illinois">
-        <div class="paths">
-          <div class="path"><h3>Illinois student, course taught at Illinois</h3><ol><li>Find the course number and section in the course listing above.</li><li>Register through Illinois's usual graduate registration system.</li><li>If registration is restricted, contact Cara Wong, Director of Graduate Studies (<a href="mailto:carawong@illinois.edu">carawong@illinois.edu</a>).</li></ol></div>
-          <div class="path"><h3>Illinois student, course taught at another member university</h3><ol><li>Find the course in Self-Service under its Illinois course number (listed with the course on this page).</li><li>Register as you would for any Illinois course.</li><li>The instructor will share the link for joining remotely and the course materials. For any other questions, you can contact the instructor.</li></ol></div>
-          <div class="path"><h3>Student from another member university, course taught at Illinois</h3><ol><li>Ask your department's PoliSci U contact or graduate office which local course number to register under.</li><li>Register at your home university.</li><li>The instructor will share the link for joining remotely and the course materials. For any other questions, you can contact the instructor.</li></ol></div>
-        </div>
-        <p class="panel-foot"><strong>Illinois PoliSci U contact:</strong> Cara J. Wong, Director of Graduate Studies · <a href="mailto:carawong@illinois.edu">carawong@illinois.edu</a><br><span class="note">Information last updated: November 2026 (Spring 2027 enrollment)</span></p>
-      </div>
-      <div class="uni-panel" id="enroll-minnesota" role="tabpanel" aria-labelledby="tab-minnesota" hidden>
-        <div class="paths">
-          <div class="path"><h3>Minnesota student, course taught at Minnesota</h3><p class="pending">Details from Minnesota coming soon.</p></div>
-          <div class="path"><h3>Minnesota student, course taught at another member university</h3><p class="pending">Details from Minnesota coming soon.</p></div>
-          <div class="path"><h3>Student from another member university, course taught at Minnesota</h3><p class="pending">Details from Minnesota coming soon.</p></div>
-        </div>
-        <p class="panel-foot"><span class="pending">These steps will be posted before registration opens. Until then, contact your Director of Graduate Studies.</span><br><strong>Minnesota PoliSci U contact:</strong> <span class="tbc">to be confirmed</span><br><span class="note">Information last updated: —</span></p>
-      </div>
-      <div class="uni-panel" id="enroll-ohio-state" role="tabpanel" aria-labelledby="tab-ohio-state" hidden>
-        <div class="paths">
-          <div class="path"><h3>Ohio State student, course taught at Ohio State</h3><p class="pending">Details from Ohio State coming soon.</p></div>
-          <div class="path"><h3>Ohio State student, course taught at another member university</h3><p class="pending">Details from Ohio State coming soon.</p></div>
-          <div class="path"><h3>Student from another member university, course taught at Ohio State</h3><p class="pending">Details from Ohio State coming soon.</p></div>
-        </div>
-        <p class="panel-foot"><span class="pending">These steps will be posted before registration opens. Until then, contact your Director of Graduate Studies.</span><br><strong>Ohio State PoliSci U contact:</strong> <span class="tbc">to be confirmed</span><br><span class="note">Information last updated: —</span></p>
-      </div>
-      <div class="uni-panel" id="enroll-wisconsin" role="tabpanel" aria-labelledby="tab-wisconsin" hidden>
-        <div class="paths">
-          <div class="path"><h3>Wisconsin–Madison student, course taught at Wisconsin–Madison</h3><p class="pending">Details from Wisconsin–Madison coming soon.</p></div>
-          <div class="path"><h3>Wisconsin–Madison student, course taught at another member university</h3><p class="pending">Details from Wisconsin–Madison coming soon.</p></div>
-          <div class="path"><h3>Student from another member university, course taught at Wisconsin–Madison</h3><p class="pending">Details from Wisconsin–Madison coming soon.</p></div>
-        </div>
-        <p class="panel-foot"><span class="pending">These steps will be posted before registration opens. Until then, contact your Director of Graduate Studies.</span><br><strong>Wisconsin–Madison PoliSci U contact:</strong> <span class="tbc">to be confirmed</span><br><span class="note">Information last updated: —</span></p>
-      </div>
   </section>
 
   <section id="faq">
@@ -276,7 +217,7 @@
     <h2>Contact</h2>
     <div class="contact-box">
       <p><strong>Questions about a specific course:</strong> contact its instructor.</p>
-      <p><strong>Questions about enrolling:</strong> contact your university's PoliSci U contact, listed under <a href="#how-to-enroll">How to Enroll</a>.</p>
+      <p><strong>Questions about enrolling:</strong> contact your department's graduate office.</p>
       <p style="margin:0"><strong>Other general questions:</strong> Cara J. Wong, Director of Graduate Studies, Department of Political Science, University of Illinois Urbana-Champaign · <a href="mailto:carawong@illinois.edu">carawong@illinois.edu</a></p>
     </div>
   </section>
@@ -339,24 +280,5 @@
   </div>
   <div class="wrap foot-note">PoliSci U page maintained by the Department of Political Science, University of Illinois Urbana-Champaign. Course details may change; check with the instructor or the Director of Graduate Studies for the latest information. Last updated November 2026.</div>
 </footer>
-<script>
-(function(){
-  var tabs=[].slice.call(document.querySelectorAll('.uni-tabs [role="tab"]'));
-  function show(t){
-    tabs.forEach(function(x){
-      var on=(x===t);
-      x.setAttribute('aria-selected',on?'true':'false');
-      document.getElementById(x.getAttribute('aria-controls')).hidden=!on;
-    });
-  }
-  tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){show(t);});
-    t.addEventListener('keydown',function(e){
-      var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
-      if(k){var n=tabs[(i+k+tabs.length)%tabs.length];n.focus();show(n);}
-    });
-  });
-})();
-</script>
 </body>
 </html>
